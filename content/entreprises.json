@@ -1,5 +1,5 @@
 {
-  "misAJour": "2026-10-29",
+  "misAJour": "2026-12-11",
   "source": "https://recherche-entreprises.api.gouv.fr/search",
   "entreprises": [
     {
@@ -14,7 +14,7 @@
       "nafLibelle": "Activités des organisations associatives",
       "icone": "association",
       "association": true,
-      "dateCreation": "2016-08-10"
+      "dateCreation": null
     },
     {
       "siren": "833937931",
@@ -28,7 +28,7 @@
       "nafLibelle": "Construction de bâtiments",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2017-10-24"
+      "dateCreation": null
     },
     {
       "siren": "984277731",
@@ -42,7 +42,7 @@
       "nafLibelle": "Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",
       "icone": "feu",
       "association": false,
-      "dateCreation": "2023-03-09"
+      "dateCreation": null
     },
     {
       "siren": "851660464",
@@ -56,7 +56,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2023-10-18"
+      "dateCreation": null
     },
     {
       "siren": "893629139",
@@ -70,7 +70,7 @@
       "nafLibelle": "Activités immobilières",
       "icone": "terrain",
       "association": false,
-      "dateCreation": "2020-12-18"
+      "dateCreation": null
     },
     {
       "siren": "890654890",
@@ -84,7 +84,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2025-04-01"
+      "dateCreation": null
     },
     {
       "siren": "890654890",
@@ -98,7 +98,7 @@
       "nafLibelle": "Autres services personnels",
       "icone": "document",
       "association": false,
-      "dateCreation": "2026-01-21"
+      "dateCreation": null
     },
     {
       "siren": "838062842",
@@ -112,7 +112,7 @@
       "nafLibelle": "Commerce de détail, à l’exception des automobiles et des motocycles",
       "icone": "commerce",
       "association": false,
-      "dateCreation": "2018-03-07"
+      "dateCreation": null
     },
     {
       "siren": "944273713",
@@ -126,7 +126,7 @@
       "nafLibelle": "Commerce de détail, à l’exception des automobiles et des motocycles",
       "icone": "commerce",
       "association": false,
-      "dateCreation": "2025-06-01"
+      "dateCreation": null
     },
     {
       "siren": "505272153",
@@ -140,7 +140,7 @@
       "nafLibelle": "Activités sportives, récréatives et de loisirs",
       "icone": "loisirs",
       "association": false,
-      "dateCreation": "2017-06-01"
+      "dateCreation": null
     },
     {
       "siren": "505272153",
@@ -154,7 +154,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2017-08-01"
+      "dateCreation": null
     },
     {
       "siren": "900239153",
@@ -168,7 +168,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2021-06-01"
+      "dateCreation": null
     },
     {
       "siren": "518073648",
@@ -182,7 +182,7 @@
       "nafLibelle": "Activités administratives et autres activités de soutien aux entreprises",
       "icone": "badge",
       "association": false,
-      "dateCreation": "2009-11-09"
+      "dateCreation": null
     },
     {
       "siren": "933882425",
@@ -196,7 +196,7 @@
       "nafLibelle": "Travaux de construction spécialisés",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2024-10-07"
+      "dateCreation": null
     },
     {
       "siren": "839138674",
@@ -210,7 +210,7 @@
       "nafLibelle": "Travaux de construction spécialisés",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2018-04-01"
+      "dateCreation": null
     },
     {
       "siren": "949016950",
@@ -224,7 +224,7 @@
       "nafLibelle": "Autres industries manufacturières",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2023-06-10"
+      "dateCreation": null
     },
     {
       "siren": "949016950",
@@ -238,7 +238,7 @@
       "nafLibelle": "Autres industries manufacturières",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2026-01-28"
+      "dateCreation": null
     },
     {
       "siren": "982802258",
@@ -252,7 +252,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2024-01-01"
+      "dateCreation": null
     },
     {
       "siren": "802272260",
@@ -266,7 +266,7 @@
       "nafLibelle": "Travaux de construction spécialisés",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2014-05-19"
+      "dateCreation": null
     },
     {
       "siren": "412200545",
@@ -280,7 +280,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2008-01-01"
+      "dateCreation": null
     },
     {
       "siren": "407734557",
@@ -294,7 +294,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2008-01-01"
+      "dateCreation": null
     },
     {
       "siren": "448381327",
@@ -308,7 +308,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2008-01-01"
+      "dateCreation": null
     },
     {
       "siren": "351590096",
@@ -322,7 +322,7 @@
       "nafLibelle": "Travaux de construction spécialisés",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2017-10-01"
+      "dateCreation": null
     },
     {
       "siren": "531441756",
@@ -336,7 +336,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2011-04-01"
+      "dateCreation": null
     },
     {
       "siren": "924357437",
@@ -350,7 +350,7 @@
       "nafLibelle": "Activités sportives, récréatives et de loisirs",
       "icone": "association",
       "association": true,
-      "dateCreation": "2023-10-17"
+      "dateCreation": null
     },
     {
       "siren": "901754093",
@@ -364,7 +364,7 @@
       "nafLibelle": "Activités des organisations associatives",
       "icone": "association",
       "association": true,
-      "dateCreation": "1978-03-29"
+      "dateCreation": null
     },
     {
       "siren": "453566556",
@@ -378,7 +378,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2018-09-01"
+      "dateCreation": null
     },
     {
       "siren": "844721795",
@@ -392,7 +392,7 @@
       "nafLibelle": "Travaux de construction spécialisés",
       "icone": "travaux",
       "association": false,
-      "dateCreation": "2019-01-02"
+      "dateCreation": null
     },
     {
       "siren": "753506252",
@@ -406,7 +406,7 @@
       "nafLibelle": "Activités des sièges sociaux ; conseil de gestion",
       "icone": "badge",
       "association": false,
-      "dateCreation": "2012-08-18"
+      "dateCreation": null
     },
     {
       "siren": "948749783",
@@ -420,7 +420,7 @@
       "nafLibelle": "Services relatifs aux bâtiments et aménagement paysager",
       "icone": "badge",
       "association": false,
-      "dateCreation": "2023-03-01"
+      "dateCreation": null
     },
     {
       "siren": "790910350",
@@ -434,7 +434,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2013-01-01"
+      "dateCreation": null
     },
     {
       "siren": "103409736",
@@ -448,7 +448,7 @@
       "nafLibelle": "Commerce de détail, à l’exception des automobiles et des motocycles",
       "icone": "commerce",
       "association": false,
-      "dateCreation": "2026-04-01"
+      "dateCreation": null
     },
     {
       "siren": "907430516",
@@ -462,7 +462,7 @@
       "nafLibelle": "Autres services personnels",
       "icone": "document",
       "association": false,
-      "dateCreation": "2021-11-30"
+      "dateCreation": null
     },
     {
       "siren": "801670472",
@@ -476,7 +476,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2017-07-01"
+      "dateCreation": null
     },
     {
       "siren": "102327798",
@@ -490,7 +490,7 @@
       "nafLibelle": "Services relatifs aux bâtiments et aménagement paysager",
       "icone": "badge",
       "association": false,
-      "dateCreation": "2026-03-10"
+      "dateCreation": null
     },
     {
       "siren": "798328100",
@@ -504,7 +504,7 @@
       "nafLibelle": "Culture et production animale, chasse et services annexes",
       "icone": "vegetal",
       "association": false,
-      "dateCreation": "2023-04-01"
+      "dateCreation": null
     }
   ]
 }
