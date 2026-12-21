@@ -1,11 +1,11 @@
 {
-  "misAJour": "2026-10-28",
+  "misAJour": "2026-12-21",
   "source": "Comptes des communes — Observatoire des finances et de la gestion publique locales (OFGL), d'après les comptes de gestion de la DGFiP",
   "exercice": 2025,
   "population": 189,
   "strate": {
     "libelle": "100 à 199 habitants",
-    "nombreCommunes": 5326
+    "nombreCommunes": 5343
   },
   "depenses": {
     "total": 135042,
@@ -62,7 +62,7 @@
     {
       "libelle": "dont personnel communal",
       "commune": 373,
-      "strate": 238
+      "strate": 237
     },
     {
       "libelle": "Impôts locaux perçus",
@@ -72,12 +72,12 @@
     {
       "libelle": "Dépenses d’équipement (travaux, achats durables)",
       "commune": 448,
-      "strate": 504
+      "strate": 503
     },
     {
       "libelle": "Dette restant à rembourser",
       "commune": 508,
-      "strate": 571
+      "strate": 570
     },
     {
       "libelle": "Épargne dégagée par le fonctionnement",
